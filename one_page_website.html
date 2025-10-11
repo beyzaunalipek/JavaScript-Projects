@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Gallery Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to Our Projects</h1>
+    <p>Click on an image to view it larger.</p>
+  </header>
+
+  <section id="gallery">
+    <div class="gallery-images">
+      <figure>
+        <img src="images/thumb1.jpg" data-large="images/large1.jpg" alt="Project 1">
+        <figcaption>Interactive JavaScript Demo</figcaption>
+      </figure>
+      <figure>
+        <img src="images/thumb2.jpg" data-large="images/large2.jpg" alt="Project 2">
+        <figcaption>Responsive Lightbox Gallery</figcaption>
+      </figure>
+      <figure>
+        <img src="images/thumb3.jpg" data-large="images/large3.jpg" alt="Project 3">
+        <figcaption>GitHub Project Showcase</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div id="lightbox">
+    <button id="lb-close" aria-label="Close (Esc)">×</button>
+    <button id="lb-prev" class="lb-nav">‹</button>
+    <img id="lb-image" alt="">
+    <div id="lb-caption"></div>
+    <button id="lb-next" class="lb-nav">›</button>
+  </div>
+
+  <!-- Contact section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form action="#" method="post">
+      <label for="name">Name:</label><br>
+      <input type="text" id="name" name="name" required><br><br>
+
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" required><br><br>
+
+      <label for="message">Message:</label><br>
+      <textarea id="message" name="message" rows="5" required></textarea><br><br>
+
+      <input type="submit" value="Send">
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Your Name. All rights reserved.</p>
+  </footer>
+
+  <script src="JS/one_page_website.js"></script>
+</body>
+</html>
