@@ -1,1 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beyza Ünal İpek | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Beyza Ünal İpek</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#github">GitHub</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#video">Video</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home">
+    <h2>Welcome!</h2>
+    <p>Hello! I'm Beyza Ünal İpek, passionate about front-end development and clean, user-friendly design. I’m currently improving my skills in HTML, CSS, and JavaScript while working on portfolio projects like this one.</p>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="gallery-text">
+      <div class="item">
+        <img src="images/office1.jpg" alt="Office 1">
+        <p>I enjoy building websites that are both functional and visually appealing.</p>
+      </div>
+      <div class="item">
+        <img src="images/office2.jpg" alt="Office 2">
+        <p>Learning new technologies keeps me motivated and inspired.</p>
+      </div>
+      <div class="item">
+        <img src="images/office3.jpg" alt="Office 3">
+        <p>Problem-solving and logic are at the heart of my approach.</p>
+      </div>
+      <div class="item">
+        <img src="images/office4.jpg" alt="Office 4">
+        <p>I’m currently focused on improving my responsive web design skills.</p>
+      </div>
+      <div class="item">
+        <img src="images/office5.jpg" alt="Office 5">
+        <p>Outside of tech, I enjoy watching movies, TV shows and focusing on continuous personal growth.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="github">
+    <h2>My GitHub</h2>
+    <p>You can find some of my projects, code experiments, and open-source contributions on my GitHub profile. I'm always learning and trying to improve my coding skills one project at a time.</p>
+    <p>Visit: <a href="https://github.com/beyzaunalipek" target="_blank">github.com/beyzaunalipek</a></p>
+  </section>
+
+  <section id="resume">
+    <h2>Download My Resume</h2>
+    <a href="documents/Beyza_Unal_Ipek_CV.pdf" download class="cv-button">📄 Download PDF</a>
+  </section>
+
+  <section id="video">
+    <h2>Intro Video</h2>
+    <div class="video-container">
+      <iframe width="560" height="315" 
+              src="https://www.youtube.com/watch?v=nwnTM7UrwPs" 
+              frameborder="0" 
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+              allowfullscreen>
+      </iframe>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form action="mailto:beyzaunalipek@gmail.com" method="POST" enctype="text/plain">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Beyza Ünal İpek</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
 
